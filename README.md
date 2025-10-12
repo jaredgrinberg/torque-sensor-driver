@@ -2,13 +2,21 @@
 
 **Author:** Jared Grinberg
 
+Multi-sensor torque measurement system with Arduino Due, Python data acquisition, and optional LCM middleware integration.
+
 ## Overview
 
 This is a **modular torque sensor driver** for Arduino-based load cell sensors, developed as part of the ARC Bridge robotics framework. The driver is designed to be **flexible and reusable** across different applications:
 
 - **Standalone use:** Access sensor data via shared memory from any Python application (supports unlimited sensors)
 - **LCM integration:** Optional middleware layer for distributed systems
-- **ARC Bridge integration:** Demonstrated with the arm2dof robot example in MuJoCo (currently 2 sensors)
+- **ARC Bridge integration:** Demonstrated with the arm2dof robot example in MuJoCo (currently 2 sensors) (https://github.com/ARCaD-Lab-UM/arc-bridge)
+
+## Supported Platforms
+- macOS
+- Linux
+
+Windows compatibility has not been tested but should work in theory.
 
 **Key Features:**
 - Multi-sensor support with automatic discovery
